@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>SwiftSitesZA</title>
+        <link rel="stylesheet" href="styles.css">
+        
+        <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    </head>
+    <body>
+       <section class="header">
+        <nav>
+            <a href="index.html"><img src="images/SwiftSitesZAlogo.png" alt="logo"></a>
+            <div class="nav-links" id="navLinks">
+                <i class="fa fa-times" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="">HOME</a></li>
+                    <li><a href="">ABOUT</a></li>
+                    <li><a href="">SERVICES</a></li>
+                    <li><a href="">CONTACT</a></li>
+                </ul>
+            </div>
+            <i class="fa fa-bars" onclick="showMenu()"></i>
+
+        </nav>
+        <div class="text-box">
+            <h1>From ideas to sites!</h1>
+            <p>We create modern and sleek ultra fast, HTML websites so you dont have to wait forever for it to load. Your time is precious to us.</p>
+            <a href="" class="hero-btn">Contact us now to turn your ideas into reality!</a>
+        </div>
+
+       </section>
+
+       <!----------Second Section-------->
+
+       <section class="services">
+            <h1>Services</h1>
+            <p>We offer a range of services from sites to QR scannable websites</p>
+
+            <div class="row">
+                <div class="service-col">
+                    <h3>Custom Websites</h3>
+                    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Nostrum quas ipsum optio omnis ad repellat vel recusandae. Veniam aperiam porro enim facilis, deleniti, hic explicabo quaerat quibusdam corporis dolore blanditiis.</p>
+                </div>
+                <div class="service-col">
+                    <h3>QR Scannable sites</h3>
+                    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Nostrum quas ipsum optio omnis ad repellat vel recusandae. Veniam aperiam porro enim facilis, deleniti, hic explicabo quaerat quibusdam corporis dolore blanditiis.</p>
+                </div>
+                <div class="service-col">
+                    <h3>Landing pages</h3>
+                    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Nostrum quas ipsum optio omnis ad repellat vel recusandae. Veniam aperiam porro enim facilis, deleniti, hic explicabo quaerat quibusdam corporis dolore blanditiis.</p>
+                </div>
+            </div>
+       </section>
+
+              <!----------Third Section-------->
+
+        <section class="cta">
+            <h1>Get in touch with us to help you build your custom site</h1>
+            <br>
+            <a class="hero-btn" href="">CONTACT US NOW</a>
+        </section>
+
+            <!----------Footer-------->
+
+            <section class="footer">
+                <h4>About Us</h4>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nam, obcaecati officia voluptatibus impedit molestias explicabo laboriosam ipsum minima perferendis reprehenderit nisi illo exercitationem error. <br> Voluptate et odio in dolore sed?</p>
+            <div class="icons">
+                <i class="fa fa-facebook"></i>
+                <i class="fa fa-twitter"></i>
+                <i class="fa fa-instagram"></i>
+            </div>
+            <p>Made with <i class="fa fa-heart-o"></i> by SwiftSites</p>
+            </section>
+
+    <script>
+        var navLinks = document.getElementById("navLinks");
+
+        function showMenu(){
+            navLinks.style.right = "0";
+        }
+        function hideMenu(){
+            navLinks.style.right = "-200px";
+        }
+    </script>
+    </body>
+</html>
